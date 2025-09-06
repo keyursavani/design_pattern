@@ -1,0 +1,7 @@
+package com.example.abstract_factory;
+
+public abstract class EmployeeAbstractFactory {
+	
+	public abstract Employee createEmployee();
+
+}
